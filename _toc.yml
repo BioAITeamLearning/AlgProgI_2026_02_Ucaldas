@@ -69,6 +69,7 @@ parts:
     sections:
     - file: content/notebooks/Clase9-Java
     - file: content/notebooks/Clase9-Python
+    - file: content/notebooks/Clase9-Repaso-Listas-Cadenas-Python
     - file: content/resources/clase-9/recursos-clase9
     - file: content/talleres/taller9
     - file: content/quices/quiz8
